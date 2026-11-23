@@ -67,8 +67,6 @@ cleanux/
 │   └── run.sh               # Suite de tests funcionales
 ├── .github/
 │   └── workflows/ci.yml     # CI: bash -n, ShellCheck, tests
-├── .vscode/
-│   └── settings.json
 └── README.md
 ```
 
